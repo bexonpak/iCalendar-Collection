@@ -3,6 +3,32 @@ VERSION:2.0
 PRODID:-//io.github.bexonpak.icalendar-collection//Pokopia Events//zh-Hant
 X-WR-CALNAME:Pokopia 活動日曆
 BEGIN:VEVENT
+SUMMARY:Pokopia 信使鳥禮物活動
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:簡介：收集白色和紅色禮盒，覈對75或85個白色
+ 禮盒預算，搭建信使鳥棲息地並取得跨年煙花獎勵。\n\n
+ 活動時間：2026-12-11 ～ 2027-01-10\n\n前半段：2026-12-11 05:00 
+ → 2026-12-26 04:59\n\n後半段：2026-12-26 05:00 → 2027-01-10 04:59
+ \n\nSpecial platter：15\n\nDecorated tree：15\n\nPresents：15\n\nJukebo
+ x：110\n\nDelibird clock：110\n\nStocking：15\n\nFestive wall decoratio
+ n：105\n\nOrnamental Stantler：110\n\nSleigh：15\n\nFestive awning：15
+ \n\nSnowflake party cooking pot：110\n\n網址：https://pokopiaguide.com
+ /zh/events/delibirds-gift-swap
+X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>收集白色和紅色禮
+ 盒，覈對75或85個白色禮盒預算，搭建信使鳥棲息地並取
+ 得跨年煙花獎勵。</p><p><b>活動時間</b><br>2026-12-11 ～ 2027-
+ 01-10</p><p><b>前半段</b><br>2026-12-11 05:00 → 2026-12-26 04:59</p><
+ p><b>後半段</b><br>2026-12-26 05:00 → 2027-01-10 04:59</p><p><b>Speci
+ al platter</b><br>15</p><p><b>Decorated tree</b><br>15</p><p><b>Presents</
+ b><br>15</p><p><b>Jukebox</b><br>110</p><p><b>Delibird clock</b><br>110</p
+ ><p><b>Stocking</b><br>15</p><p><b>Festive wall decoration</b><br>105</p><
+ p><b>Ornamental Stantler</b><br>110</p><p><b>Sleigh</b><br>15</p><p><b>Fes
+ tive awning</b><br>15</p><p><b>Snowflake party cooking pot</b><br>110</p><
+ p><b>網址</b><br><a href="https://pokopiaguide.com/zh/events/delibirds-g
+ ift-swap">https://pokopiaguide.com/zh/events/delibirds-gift-swap</a></p>
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:啃果蟲活動完整資料
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261202
