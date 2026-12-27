@@ -75,20 +75,54 @@ def parse_listing(list_html):
     return cards
 
 
-ROWS_RE = re.compile(
-    r'<tr[^>]*>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*</tr>',
-    re.DOTALL,
+# Keep row and cell boundaries independent. A two-cell regex can swallow extra
+# cells into its final capture (e.g. quantity 1 and cost 5 become "15").
+TABLE_OR_HEADING_RE = re.compile(
+    r'<(?P<tag>table|h[2-4])\b[^>]*>(?P<body>.*?)</(?P=tag)\s*>',
+    re.DOTALL | re.IGNORECASE,
 )
+ROWS_RE = re.compile(r'<tr\b[^>]*>(.*?)</tr\s*>', re.DOTALL | re.IGNORECASE)
+CELLS_RE = re.compile(r'<(th|td)\b[^>]*>(.*?)</\1\s*>', re.DOTALL | re.IGNORECASE)
 
 
 def parse_detail_rows(detail_html):
-    """Extract (label, value) pairs from the detail page info table."""
+    """Extract (label, value) pairs without losing multi-column table data."""
     rows = []
-    for m in ROWS_RE.finditer(detail_html):
-        label = clean_text(m.group(1))
-        value = clean_text(m.group(2))
-        if label and value:
-            rows.append((label, value))
+    heading = ''
+    for block in TABLE_OR_HEADING_RE.finditer(detail_html):
+        if block.group('tag').lower() != 'table':
+            heading = clean_text(block.group('body'))
+            continue
+
+        headers = []
+        phase = re.search(r'前半段|後半段', heading)
+        for row in ROWS_RE.finditer(block.group('body')):
+            cells = [(tag.lower(), clean_text(body))
+                     for tag, body in CELLS_RE.findall(row.group(1))]
+            if not cells:
+                continue
+            if all(tag == 'th' for tag, _ in cells):
+                headers = [value for _, value in cells]
+                continue
+            # Keep the existing scope: only data rows with a td label.
+            if len(cells) < 2 or any(tag != 'td' for tag, _ in cells):
+                continue
+
+            label = cells[0][1]
+            if len(cells) == 2:
+                value = cells[1][1]
+            else:
+                fields = []
+                for i, (_, cell) in enumerate(cells[1:], start=1):
+                    if not cell:
+                        continue
+                    name = headers[i] if len(headers) == len(cells) else ''
+                    fields.append(f"{name or f'欄位 {i + 1}'}：{cell}")
+                value = '，'.join(fields)
+                if value and phase:
+                    value = f"{phase.group()} · {value}"
+            if label and value:
+                rows.append((label, value))
     return rows
 
 

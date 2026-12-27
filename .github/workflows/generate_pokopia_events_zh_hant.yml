@@ -18,6 +18,8 @@ jobs:
           python-version: '3.10'
       - name: Install dependencies
         run: pip install requests icalendar pytz
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
       - name: Generate ICS
         run: python pokemon/pokopia/generate_events_zh_hant_ics.py
       - name: Commit and push
