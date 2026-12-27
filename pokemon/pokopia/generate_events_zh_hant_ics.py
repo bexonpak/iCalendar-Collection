@@ -3,7 +3,7 @@ import os
 import re
 import time
 import requests
-from datetime import datetime, date, timedelta
+from datetime import datetime, date, timedelta, timezone
 from icalendar import Calendar, Event
 import pytz
 
@@ -219,6 +219,37 @@ def build_html_description(desc, time_str, rows, time_labels, url):
     return ''.join(parts)
 
 
+def event_uid(slug):
+    """Use the source slug as a stable identity across refreshes."""
+    return f"pokopia-{slug}@bexonpak.github.io"
+
+
+def utc_if_timed(value):
+    # All-day dates must remain dates. UTC timed values require no VTIMEZONE.
+    return value.astimezone(timezone.utc) if isinstance(value, datetime) else value
+
+
+def load_previous_events(path):
+    """Keep the revision timestamp for events whose contents have not changed."""
+    try:
+        with open(path, 'rb') as f:
+            cal = Calendar.from_ical(f.read())
+    except (OSError, ValueError):
+        return {}
+
+    return {str(event['UID']): event for event in cal.walk('VEVENT')
+            if 'UID' in event and 'DTSTAMP' in event}
+
+
+def set_event_stamp(event, previous, generated_at):
+    if previous is not None:
+        event.add('dtstamp', previous.decoded('DTSTAMP'))
+        if event.to_ical() == previous.to_ical():
+            return
+        del event['DTSTAMP']
+    event.add('dtstamp', generated_at)
+
+
 def main():
     print("Fetching event list...")
     list_html = fetch(LIST_URL)
@@ -234,6 +265,10 @@ def main():
     cal.add('prodid', '-//io.github.bexonpak.icalendar-collection//Pokopia Events//zh-Hant')
     cal.add('version', '2.0')
     cal.add('x-wr-calname', 'Pokopia 活動日曆')
+
+    output_path = 'calendar/pokopia_events_zh_hant.ics'
+    previous_events = load_previous_events(output_path)
+    generated_at = datetime.now(timezone.utc).replace(microsecond=0)
 
     added = 0
     for card in cards:
@@ -256,11 +291,14 @@ def main():
         html_desc = build_html_description(card['desc'], time_str, rows, time_labels, detail_url)
 
         event = Event()
+        uid = event_uid(slug)
+        event.add('uid', uid)
         event.add('summary', card['title'])
-        event.add('dtstart', start)
-        event.add('dtend', end)
+        event.add('dtstart', utc_if_timed(start))
+        event.add('dtend', utc_if_timed(end))
         event.add('description', description)
         event.add('x-alt-desc', html_desc, parameters={'FMTTYPE': 'text/html'})
+        set_event_stamp(event, previous_events.get(uid), generated_at)
         cal.add_component(event)
         added += 1
         print(f"    ✓ Added: {start} ~ {end}")
@@ -270,7 +308,6 @@ def main():
         return
 
     os.makedirs('calendar', exist_ok=True)
-    output_path = 'calendar/pokopia_events_zh_hant.ics'
     with open(output_path, 'wb') as f:
         f.write(cal.to_ical())
 

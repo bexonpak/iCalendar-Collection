@@ -3,6 +3,8 @@ VERSION:2.0
 PRODID:-//io.github.bexonpak.icalendar-collection//Pokopia Events//zh-Hant
 X-WR-CALNAME:Pokopia 活動日曆
 BEGIN:VEVENT
+UID:pokopia-delibirds-gift-swap@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:Pokopia 信使鳥禮物活動
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270111
@@ -29,6 +31,8 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>收集白色和紅色禮
  ift-swap">https://pokopiaguide.com/zh/events/delibirds-gift-swap</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-apples-to-applin@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:啃果蟲活動完整資料
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261202
@@ -55,6 +59,8 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>五隻寶可夢、三種
  okopiaguide.com/zh/events/apples-to-applin</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-pumpkaboo-halloween-event@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢Pokopia萬聖節攻略
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261102
@@ -85,6 +91,8 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>查看Pokopia萬聖節活
  pkaboo-halloween-event</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-bulbasaur-jump-rope@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:妙蛙種子跳大繩大賽攻略
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260929
@@ -118,9 +126,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>妙蛙種子跳大繩大
  asaur-jump-rope</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-feebas-beautiful-scale-collection@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢 Pokopia 醜醜魚美麗鱗片收集活動
-DTSTART;TZID=Asia/Hong_Kong:20260813T050000
-DTEND;TZID=Asia/Hong_Kong:20260828T045900
+DTSTART:20260812T210000Z
+DTEND:20260827T205900Z
 DESCRIPTION:簡介：寶可夢 Pokopia 醜醜魚美麗鱗片收集活動
  攻略，包含 2026 年 8 月 13 日至 28 日活動時間、Ver. 2.0.0 
  參加條件、醜醜魚與美納斯的棲息地材料、美麗鱗片收
@@ -161,9 +171,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>寶可夢 Pokopia 醜醜
  ide.com/zh/events/feebas-beautiful-scale-collection</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-zorua-hide-and-sneak-event@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢 Pokopia 索羅亞捉迷藏活動
-DTSTART;TZID=Asia/Hong_Kong:20260719T050000
-DTEND;TZID=Asia/Hong_Kong:20260727T045900
+DTSTART:20260718T210000Z
+DTEND:20260726T205900Z
 DESCRIPTION:簡介：寶可夢 Pokopia 索羅亞捉迷藏大賽活動存
  檔（2026/7/19～7/27）。活動條件、計時玩法、雲之島連線
  規則、獎勵歸屬與結束說明。\n\n活動時間：2026 年 7 月 1
@@ -186,9 +198,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>寶可夢 Pokopia 索羅
  com/zh/events/zorua-hide-and-sneak-event</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-jirachi-event@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢Pokopia 基拉祈活動
-DTSTART;TZID=Asia/Hong_Kong:20260623T050000
-DTEND;TZID=Asia/Hong_Kong:20260708T045900
+DTSTART:20260622T210000Z
+DTEND:20260707T205900Z
 DESCRIPTION:簡介：寶可夢Pokopia 基拉祈活動攻略（6/23～7/8
  ）。與幻之寶可夢基拉祈成為朋友，製作短籤達成願望
  ，收集閃亮短籤兌換星空主題家具。\n\n活動時間：2026 
@@ -221,9 +235,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>寶可夢Pokopia 基拉
  a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-sableye-event@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢 Pokopia 勾魂眼限時活動完整攻略
-DTSTART;TZID=Asia/Hong_Kong:20260429T050000
-DTEND;TZID=Asia/Hong_Kong:20260514T045900
+DTSTART:20260428T210000Z
+DTEND:20260513T205900Z
 DESCRIPTION:簡介：寶可夢 Pokopia 勾魂眼限時活動完整攻略
  指南（4 月 29 日至 5 月 14 日）。在夢之島洞窟收集紅水
  晶碎片，購買全部 10 種露營主題家具，搭建尋寶套裝棲
@@ -263,6 +279,8 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>寶可夢 Pokopia 勾魂
  t</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-april-fools-day@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:寶可夢 Pokopia 愚人節限時活動完整攻略
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
@@ -288,9 +306,11 @@ X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>寶可夢 Pokopia 2026
  ril-fools-day</a></p>
 END:VEVENT
 BEGIN:VEVENT
+UID:pokopia-more-spores-for-hoppip@bexonpak.github.io
+DTSTAMP:20261227T015644Z
 SUMMARY:Pokemon Pokopia 毽子草棉花孢子活動
-DTSTART;TZID=Asia/Hong_Kong:20260310T040000
-DTEND;TZID=Asia/Hong_Kong:20260325T035900
+DTSTART:20260309T200000Z
+DTEND:20260324T195900Z
 DESCRIPTION:簡介：Pokopia 毽子草限時活動完整攻略。前往夢
  之島收集棉花孢子，用野餐主題家具打造棲息地，在活
  動截止 3 月 24 日前與毽子草、毽子花、毽子棉成為夥伴
