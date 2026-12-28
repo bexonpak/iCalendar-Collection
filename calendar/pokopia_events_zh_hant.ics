@@ -3,44 +3,54 @@ VERSION:2.0
 PRODID:-//io.github.bexonpak.icalendar-collection//Pokopia Events//zh-Hant
 X-WR-CALNAME:Pokopia 活動日曆
 BEGIN:VEVENT
-SUMMARY:Pokopia 信使鳥禮物活動
+SUMMARY:Pokopia · 信使鳥活動後半段與跨年煙火
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261227T072140Z
+DTSTAMP:20261228T150015Z
 UID:pokopia-delibirds-gift-swap@bexonpak.github.io
-DESCRIPTION:簡介：收集白色和紅色禮盒，覈對75或85個白色
- 禮盒預算，搭建信使鳥棲息地並取得跨年煙花獎勵。\n\n
- 活動時間：2026-12-11 ～ 2027-01-10\n\n前半段：2026-12-11 05:00 
- → 2026-12-26 04:59\n\n後半段：2026-12-26 05:00 → 2027-01-10 04:59
- \n\nSpecial platter：前半段 · 數量：1，白色禮盒：5\n\nDecora
- ted tree：前半段 · 數量：1，白色禮盒：5\n\nPresents：前半
- 段 · 數量：1，白色禮盒：5\n\nJukebox：前半段 · 數量：1
- ，白色禮盒：10\n\nDelibird clock：前半段 · 數量：1，白色
- 禮盒：10\n\nStocking：前半段 · 數量：1，白色禮盒：5\n\nFe
- stive wall decoration：前半段 · 數量：10，白色禮盒：5\n\nOrn
- amental Stantler：前半段 · 數量：1，白色禮盒：10\n\nSleigh
- ：前半段 · 數量：1，白色禮盒：5\n\nFestive awning：前半
- 段 · 數量：1，白色禮盒：5\n\nSnowflake party cooking pot：前
- 半段 · 數量：1，白色禮盒：10\n\n網址：https://pokopiaguide.
- com/zh/events/delibirds-gift-swap
-X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>收集白色和紅色禮
- 盒，覈對75或85個白色禮盒預算，搭建信使鳥棲息地並取
- 得跨年煙花獎勵。</p><p><b>活動時間</b><br>2026-12-11 ～ 2027-
- 01-10</p><p><b>前半段</b><br>2026-12-11 05:00 → 2026-12-26 04:59</p><
- p><b>後半段</b><br>2026-12-26 05:00 → 2027-01-10 04:59</p><p><b>Speci
- al platter</b><br>前半段 · 數量：1，白色禮盒：5</p><p><b>Deco
- rated tree</b><br>前半段 · 數量：1，白色禮盒：5</p><p><b>Pres
- ents</b><br>前半段 · 數量：1，白色禮盒：5</p><p><b>Jukebox</b
- ><br>前半段 · 數量：1，白色禮盒：10</p><p><b>Delibird clock</
- b><br>前半段 · 數量：1，白色禮盒：10</p><p><b>Stocking</b><br
- >前半段 · 數量：1，白色禮盒：5</p><p><b>Festive wall decorati
- on</b><br>前半段 · 數量：10，白色禮盒：5</p><p><b>Ornamental 
- Stantler</b><br>前半段 · 數量：1，白色禮盒：10</p><p><b>Sleig
- h</b><br>前半段 · 數量：1，白色禮盒：5</p><p><b>Festive awnin
- g</b><br>前半段 · 數量：1，白色禮盒：5</p><p><b>Snowflake par
- ty cooking pot</b><br>前半段 · 數量：1，白色禮盒：10</p><p><b
- >網址</b><br><a href="https://pokopiaguide.com/zh/events/delibirds-gift-
- swap">https://pokopiaguide.com/zh/events/delibirds-gift-swap</a></p>
+DESCRIPTION:簡介：每種獎勵各換一份要70個紅色禮物盒，略
+ 過備用鍋則要60個。若還沒辦派對，再留20個。前半段存
+ 下的紅盒也能用。\n\n活動時間：2026-12-11 ～ 2027-01-10\n\n
+ 冰雪派對鍋 ×1：10\n\n唱片機 ×1：5\n\n取樣機 ×1：5\n\n百
+ 變怪氣球 ×1：5\n\n百變怪招牌 ×1：5\n\n紙花發射器 ×1：1
+ 0\n\n火焰發射器 ×1：10\n\n泡泡發射器 ×1：10\n\n天花板聚
+ 光燈 ×1：5\n\n小舞台 ×1：5\n\n前半段：2026-12-11 05:00 → 20
+ 26-12-26 04:59\n\n後半段：2026-12-26 05:00 → 2027-01-10 04:59\n\n特
+ 別大餐：前半段 · 數量：1，白色禮盒：5\n\n裝飾樹：前
+ 半段 · 數量：1，白色禮盒：5\n\n禮物堆：前半段 · 數量
+ ：1，白色禮盒：5\n\n自動點唱機：前半段 · 數量：1，白
+ 色禮盒：10\n\n信使鳥鐘：前半段 · 數量：1，白色禮盒：
+ 10\n\n襪子：前半段 · 數量：1，白色禮盒：5\n\n草葉緞帶
+ 壁飾：前半段 · 數量：10，白色禮盒：5\n\n驚角鹿擺飾：
+ 前半段 · 數量：1，白色禮盒：10\n\n雪橇：前半段 · 數
+ 量：1，白色禮盒：5\n\n閃亮遮陽棚：前半段 · 數量：1，
+ 白色禮盒：5\n\n冰雪派對鍋：前半段 · 數量：1，白色禮
+ 盒：10\n\n網址：https://pokopiaguide.com/zh/events/delibirds-gift-swa
+ p
+X-ALT-DESC;FMTTYPE=text/html:<p><b>簡介</b><br>每種獎勵各換一份
+ 要70個紅色禮物盒，略過備用鍋則要60個。若還沒辦派對
+ ，再留20個。前半段存下的紅盒也能用。</p><p><b>活動時
+ 間</b><br>2026-12-11 ～ 2027-01-10</p><p><b>冰雪派對鍋 ×1</b><br>1
+ 0</p><p><b>唱片機 ×1</b><br>5</p><p><b>取樣機 ×1</b><br>5</p><p><b
+ >百變怪氣球 ×1</b><br>5</p><p><b>百變怪招牌 ×1</b><br>5</p><p>
+ <b>紙花發射器 ×1</b><br>10</p><p><b>火焰發射器 ×1</b><br>10</p
+ ><p><b>泡泡發射器 ×1</b><br>10</p><p><b>天花板聚光燈 ×1</b><b
+ r>5</p><p><b>小舞台 ×1</b><br>5</p><p><b>前半段</b><br>2026-12-11 0
+ 5:00 → 2026-12-26 04:59</p><p><b>後半段</b><br>2026-12-26 05:00 → 2
+ 027-01-10 04:59</p><p><b>特別大餐</b><br>前半段 · 數量：1，白
+ 色禮盒：5</p><p><b>裝飾樹</b><br>前半段 · 數量：1，白色
+ 禮盒：5</p><p><b>禮物堆</b><br>前半段 · 數量：1，白色禮
+ 盒：5</p><p><b>自動點唱機</b><br>前半段 · 數量：1，白色
+ 禮盒：10</p><p><b>信使鳥鐘</b><br>前半段 · 數量：1，白色
+ 禮盒：10</p><p><b>襪子</b><br>前半段 · 數量：1，白色禮盒
+ ：5</p><p><b>草葉緞帶壁飾</b><br>前半段 · 數量：10，白色
+ 禮盒：5</p><p><b>驚角鹿擺飾</b><br>前半段 · 數量：1，白
+ 色禮盒：10</p><p><b>雪橇</b><br>前半段 · 數量：1，白色禮
+ 盒：5</p><p><b>閃亮遮陽棚</b><br>前半段 · 數量：1，白色
+ 禮盒：5</p><p><b>冰雪派對鍋</b><br>前半段 · 數量：1，白
+ 色禮盒：10</p><p><b>網址</b><br><a href="https://pokopiaguide.com/zh
+ /events/delibirds-gift-swap">https://pokopiaguide.com/zh/events/delibirds-
+ gift-swap</a></p>
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:啃果蟲活動完整資料
